@@ -1,26 +1,61 @@
-import { auth } from "@grid-my-life/auth";
-import { env } from "@grid-my-life/env/server";
-import { Hono } from "hono";
-import { cors } from "hono/cors";
-import { logger } from "hono/logger";
+import { initializeAuth } from "@grid-my-life/auth";
+import { logger } from "@grid-my-life/core/logger";
+import { closeDB, initializeDB } from "@grid-my-life/db";
+import { redisService } from "@grid-my-life/db/redis";
+import { serve } from "bun";
+import { app } from "./app";
 
-const app = new Hono();
+const PORT = Number(process.env.PORT ?? 3000);
 
-app.use(logger());
-app.use(
-  "/*",
-  cors({
-    origin: env.CORS_ORIGIN,
-    allowMethods: ["GET", "POST", "OPTIONS"],
-    allowHeaders: ["Content-Type", "Authorization"],
-    credentials: true,
-  }),
-);
+// Bootstrap
+async function bootstrap() {
+	logger.info("Initializing services");
 
-app.on(["POST", "GET"], "/api/auth/*", (c) => auth.handler(c.req.raw));
+	await redisService.connect();
+	await initializeDB();
+	initializeAuth();
 
-app.get("/", (c) => {
-  return c.text("OK");
+	logger.info("Starting server");
+
+	const server = serve({
+		fetch: app.fetch,
+		port: PORT,
+	});
+
+	logger.info(
+		{
+			port: PORT,
+			env: process.env.NODE_ENV ?? "development",
+		},
+		"Server started successfully"
+	);
+
+	return server;
+}
+
+const server = await bootstrap();
+
+// Graceful shutdown
+process.on("SIGINT", async () => {
+	logger.info("SIGINT received, shutting down");
+	await closeDB();
+	server.stop();
+	process.exit(0);
 });
 
-export default app;
+process.on("SIGTERM", async () => {
+	logger.info("SIGTERM received, shutting down");
+	await closeDB();
+	server.stop();
+	process.exit(0);
+});
+
+process.on("uncaughtException", (error) => {
+	logger.fatal({ error }, "Uncaught exception");
+	process.exit(1);
+});
+
+process.on("unhandledRejection", (reason) => {
+	logger.fatal({ reason }, "Unhandled promise rejection");
+	process.exit(1);
+});

@@ -1,6 +1,15 @@
-import { env } from "@grid-my-life/env/server";
-import { drizzle } from "drizzle-orm/node-postgres";
+import { logger } from "@grid-my-life/core/logger";
+import { closePool, createPool } from "./client";
+import { getDB } from "./drizzle";
 
-import * as schema from "./schema";
+export async function initializeDB() {
+	const pool = createPool();
+	// Fail fast check
+	await pool.query("select 1");
+	logger.info("database initialized successfully");
+	getDB();
+}
 
-export const db = drizzle(env.DATABASE_URL, { schema });
+export async function closeDB() {
+	await closePool();
+}

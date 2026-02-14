@@ -13,6 +13,8 @@
     "@grid-my-life/auth": "workspace:*",
     "@grid-my-life/db": "workspace:*",
     "@grid-my-life/env": "workspace:*",
+    "@grid-my-life/health": "workspace:*",
+    "@grid-my-life/core": "workspace:*",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
     "hono": "^4.8.2",

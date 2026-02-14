@@ -1,0 +1,19 @@
+{
+  "name": "@grid-my-life/health",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./service.ts"
+    }
+  },
+  "dependencies": {
+    "@grid-my-life/env": "workspace:*",
+    "@grid-my-life/db": "workspace:*",
+    "drizzle-orm": "^0.45.1",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@grid-my-life/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

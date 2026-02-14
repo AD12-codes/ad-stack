@@ -14,7 +14,7 @@
     "@grid-my-life/db": "workspace:*",
     "@grid-my-life/env": "workspace:*",
     "@polar-sh/better-auth": "catalog:",
-    "@polar-sh/sdk": "^0.42.2",
+    "@polar-sh/sdk": "^0.43.0",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
     "zod": "catalog:"
