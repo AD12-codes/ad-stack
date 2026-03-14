@@ -1,5 +1,5 @@
 {
-  "name": "grid-my-life",
+  "name": "ad-stack",
   "private": true,
   "workspaces": {
     "packages": [
@@ -23,22 +23,22 @@
     "dev:native": "turbo -F native dev",
     "dev:web": "turbo -F web dev",
     "dev:server": "turbo -F server dev",
-    "db:push": "turbo -F @grid-my-life/db db:push",
-    "db:studio": "turbo -F @grid-my-life/db db:studio",
-    "db:generate": "turbo -F @grid-my-life/db db:generate",
-    "db:migrate": "turbo -F @grid-my-life/db db:migrate",
+    "db:push": "turbo -F @ad-stack/db db:push",
+    "db:studio": "turbo -F @ad-stack/db db:studio",
+    "db:generate": "turbo -F @ad-stack/db db:generate",
+    "db:migrate": "turbo -F @ad-stack/db db:migrate",
     "check": "ultracite check",
     "fix": "ultracite fix",
     "prepare": "husky"
   },
   "dependencies": {
-    "@grid-my-life/env": "workspace:*",
+    "@ad-stack/env": "workspace:*",
     "dotenv": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.14",
-    "@grid-my-life/config": "workspace:*",
+    "@ad-stack/config": "workspace:*",
     "@types/bun": "catalog:",
     "husky": "latest",
     "lint-staged": "latest",

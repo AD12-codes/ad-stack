@@ -1,4 +1,4 @@
-import { getHealth } from "@grid-my-life/health";
+import { getHealth } from "@ad-stack/health";
 import { Hono } from "hono";
 
 const health = new Hono();

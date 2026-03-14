@@ -1,5 +1,5 @@
-import { logger } from "@grid-my-life/core/logger";
-import { env } from "@grid-my-life/env/server";
+import { logger } from "@ad-stack/core/logger";
+import { env } from "@ad-stack/env/server";
 import Redis from "ioredis";
 
 class RedisService {

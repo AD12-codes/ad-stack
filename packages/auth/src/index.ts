@@ -1,7 +1,7 @@
-import { getDB } from "@grid-my-life/db/drizzle";
-import { redisService } from "@grid-my-life/db/redis";
-import { accounts, users, verifications } from "@grid-my-life/db/schema/auth";
-import { env } from "@grid-my-life/env/server";
+import { getDB } from "@ad-stack/db/drizzle";
+import { redisService } from "@ad-stack/db/redis";
+import { accounts, users, verifications } from "@ad-stack/db/schema/auth";
+import { env } from "@ad-stack/env/server";
 import { checkout, polar, portal, webhooks } from "@polar-sh/better-auth";
 import { Polar } from "@polar-sh/sdk";
 import { type BetterAuthOptions, betterAuth } from "better-auth";

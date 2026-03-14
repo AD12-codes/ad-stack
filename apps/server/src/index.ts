@@ -1,7 +1,7 @@
-import { initializeAuth } from "@grid-my-life/auth";
-import { logger } from "@grid-my-life/core/logger";
-import { closeDB, initializeDB } from "@grid-my-life/db";
-import { redisService } from "@grid-my-life/db/redis";
+import { initializeAuth } from "@ad-stack/auth";
+import { logger } from "@ad-stack/core/logger";
+import { closeDB, initializeDB } from "@ad-stack/db";
+import { redisService } from "@ad-stack/db/redis";
 import { serve } from "bun";
 import { app } from "./app";
 

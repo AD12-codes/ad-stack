@@ -1,5 +1,5 @@
-import { getAuth } from "@grid-my-life/auth";
-import { logger } from "@grid-my-life/core/logger";
+import { getAuth } from "@ad-stack/auth";
+import { logger } from "@ad-stack/core/logger";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import routes from "./routes";

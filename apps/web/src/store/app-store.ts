@@ -44,7 +44,7 @@ export const useAppStore = create<AppState>()(
 			// ...createGridSlice(...args),
 		}),
 		{
-			name: "grid-my-life",
+			name: "ad-stack",
 			enabled: import.meta.env.DEV,
 		}
 	)

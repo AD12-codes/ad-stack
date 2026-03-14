@@ -2,6 +2,26 @@
 
 A modern full-stack TypeScript monorepo built with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack). Features social authentication, PostgreSQL with Drizzle ORM, Redis caching, and a React frontend with file-based routing.
 
+---
+
+## ⚡ First Step After Cloning
+
+This is a **template repository**. Before doing anything else, run the rename script to replace every occurrence of `ad-stack` (package names, imports, config files) with your own project name and reinstall dependencies:
+
+```bash
+bash scripts/rename-project.sh
+```
+
+The script will:
+
+1. Ask you for a project name (lowercase letters, numbers, hyphens — e.g. `my-app`)
+2. Replace `ad-stack` everywhere across the entire monorepo — `package.json` files, TypeScript source, config files, and more
+3. Delete the stale `bun.lock` and run `bun install` so all `@your-name/*` workspace packages resolve correctly
+
+> You only need to run this **once**, right after cloning. After that, every Turborepo command (`bun dev`, `bun run db:push`, etc.) will use your project name automatically.
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
@@ -200,6 +220,12 @@ bun run dev
 - Health check: [http://localhost:3000/api/v1/health](http://localhost:3000/api/v1/health)
 
 ## Available Scripts
+
+### Setup
+
+| Command | Description |
+|---------|-------------|
+| `bash scripts/rename-project.sh` | **Run once after cloning** — rename the template to your project and reinstall deps |
 
 ### Root (Turborepo)
 

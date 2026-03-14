@@ -1,5 +1,5 @@
 {
-  "name": "@grid-my-life/env",
+  "name": "@ad-stack/env",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -13,7 +13,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@grid-my-life/config": "workspace:*",
+    "@ad-stack/config": "workspace:*",
     "@types/bun": "catalog:",
     "typescript": "catalog:"
   }

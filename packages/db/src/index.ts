@@ -1,4 +1,4 @@
-import { logger } from "@grid-my-life/core/logger";
+import { logger } from "@ad-stack/core/logger";
 import { closePool, createPool } from "./client";
 import { getDB } from "./drizzle";
 

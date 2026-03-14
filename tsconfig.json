@@ -1,5 +1,5 @@
 {
-  "extends": "@grid-my-life/config/tsconfig.base.json",
+  "extends": "@ad-stack/config/tsconfig.base.json",
   "compilerOptions": {
     "strictNullChecks": true
   }

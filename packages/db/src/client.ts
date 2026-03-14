@@ -1,4 +1,4 @@
-import { env } from "@grid-my-life/env/server";
+import { env } from "@ad-stack/env/server";
 import { Pool } from "pg";
 
 let pool: Pool | null = null;

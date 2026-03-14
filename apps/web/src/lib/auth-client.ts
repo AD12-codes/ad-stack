@@ -1,4 +1,4 @@
-import { env } from "@grid-my-life/env/web";
+import { env } from "@ad-stack/env/web";
 import { polarClient } from "@polar-sh/better-auth";
 import { createAuthClient } from "better-auth/react";
 

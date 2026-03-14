@@ -1,4 +1,4 @@
-import { env } from "@grid-my-life/env/server";
+import { env } from "@ad-stack/env/server";
 import { Polar } from "@polar-sh/sdk";
 
 export const polarClient = new Polar({

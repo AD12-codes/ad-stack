@@ -1,4 +1,4 @@
-import { getDB } from "@grid-my-life/db/drizzle";
+import { getDB } from "@ad-stack/db/drizzle";
 import { sql } from "drizzle-orm";
 import type { DependencyCheckResult } from "../types";
 

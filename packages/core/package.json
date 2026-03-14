@@ -1,5 +1,5 @@
 {
-  "name": "@grid-my-life/core",
+  "name": "@ad-stack/core",
   "type": "module",
   "exports": {
     "./logger": {
@@ -12,7 +12,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@grid-my-life/config": "workspace:*",
+    "@ad-stack/config": "workspace:*",
     "typescript": "catalog:"
   }
 }

@@ -10,18 +10,18 @@
     "start": "bun run dist/index.mjs"
   },
   "dependencies": {
-    "@grid-my-life/auth": "workspace:*",
-    "@grid-my-life/db": "workspace:*",
-    "@grid-my-life/env": "workspace:*",
-    "@grid-my-life/health": "workspace:*",
-    "@grid-my-life/core": "workspace:*",
+    "@ad-stack/auth": "workspace:*",
+    "@ad-stack/db": "workspace:*",
+    "@ad-stack/env": "workspace:*",
+    "@ad-stack/health": "workspace:*",
+    "@ad-stack/core": "workspace:*",
     "better-auth": "catalog:",
     "dotenv": "catalog:",
     "hono": "^4.8.2",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@grid-my-life/config": "workspace:*",
+    "@ad-stack/config": "workspace:*",
     "@types/bun": "catalog:",
     "tsdown": "^0.16.5",
     "typescript": "catalog:"
